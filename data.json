@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T08:30:46.806Z",
+  "updatedAt": "2026-12-01T08:31:50.713Z",
   "accounts": {
     "admin": {
       "passwordHash": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
@@ -109,10 +109,10 @@
       "companyLocation": "西安",
       "position": "FPGA工程师",
       "sendDate": "2026-08-26",
-      "salaryExpect": "16K~20K",
+      "salaryExpect": "19K",
       "status": "面试",
       "remark": "https://novastar.zhiye.com/personal/deliveryRecord\n1-综合测评些许超时\n2-已发邮箱告知HR是否有影响，等待回复\n9.21找导员给了简历，等待初筛\n9/23感谢信 可能综合测评未过\n9/23 换199重新申请FPGA开发\n9/30 重发测评但是无法答题\n11/21 加微信约面试\n11/25 16：45 线上一面 项目+技术 3~5工作日出结果\n11/26 16：30 线上二面 苗少锋 看图手撕代码\n12/1 10：00 线上 其他主管面（张志娟）开放性问题\n12/1 14：00 线上 offer沟通",
-      "updatedAt": 1796095035366,
+      "updatedAt": 1796113867725,
       "owner": "lbw"
     },
     {
